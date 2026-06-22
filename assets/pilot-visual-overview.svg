@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">Waikiki Beach Sharing Stations Pilot Overview</title>
+  <desc id="desc">Diagram showing a 90-day Waikiki beach gear sharing station pilot with gear flow, station design, partners, and evaluation.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f7faf8; }
+      .title { font: 700 38px Arial, sans-serif; fill: #16352f; }
+      .subtitle { font: 400 19px Arial, sans-serif; fill: #48635c; }
+      .label { font: 700 22px Arial, sans-serif; fill: #17352f; }
+      .small { font: 400 17px Arial, sans-serif; fill: #2f4741; }
+      .tiny { font: 400 15px Arial, sans-serif; fill: #536963; }
+      .card { fill: #ffffff; stroke: #c9d9d2; stroke-width: 2; rx: 10; }
+      .blue { fill: #e5f4ff; stroke: #9cc7e3; stroke-width: 2; rx: 10; }
+      .green { fill: #e7f1ed; stroke: #b9d1c7; stroke-width: 2; rx: 10; }
+      .gold { fill: #fff4df; stroke: #e4bf73; stroke-width: 2; rx: 10; }
+      .line { stroke: #5b7f73; stroke-width: 4; fill: none; marker-end: url(#arrow); }
+      .pill { fill: #19342f; rx: 18; }
+      .pillText { font: 700 15px Arial, sans-serif; fill: #ffffff; }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#5b7f73"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1400" height="900"/>
+
+  <text class="title" x="70" y="75">Waikiki Beach Sharing Stations</text>
+  <text class="subtitle" x="70" y="108">A 90-day community stewardship pilot to prevent abandoned beach gear from becoming shoreline debris.</text>
+
+  <rect class="pill" x="70" y="138" width="342" height="36"/>
+  <text class="pillText" x="92" y="162">Borrow it. Use it. Rinse it. Return it.</text>
+
+  <rect class="card" x="70" y="225" width="250" height="145"/>
+  <text class="label" x="95" y="265">Visitor Gear</text>
+  <text class="small" x="95" y="302">Low-cost beach gear</text>
+  <text class="small" x="95" y="327">is bought, used, and</text>
+  <text class="small" x="95" y="352">often left behind.</text>
+
+  <rect class="gold" x="405" y="205" width="270" height="170"/>
+  <text class="label" x="435" y="248">Risk Point</text>
+  <text class="small" x="435" y="285">Abandoned gear can</text>
+  <text class="small" x="435" y="310">become plastic debris,</text>
+  <text class="small" x="435" y="335">foam fragments, and</text>
+  <text class="small" x="435" y="360">cleanup burden.</text>
+
+  <rect class="green" x="760" y="190" width="330" height="200"/>
+  <text class="label" x="790" y="232">Sharing Station</text>
+  <text class="small" x="790" y="270">Small-gear basket</text>
+  <text class="small" x="790" y="296">Board and fins rack</text>
+  <text class="small" x="790" y="322">Shower-adjacent when possible</text>
+  <text class="small" x="790" y="348">Free, donated, self-service</text>
+
+  <rect class="blue" x="1180" y="225" width="150" height="145"/>
+  <text class="label" x="1208" y="265">Outcome</text>
+  <text class="small" x="1208" y="302">Usable gear</text>
+  <text class="small" x="1208" y="327">stays out of</text>
+  <text class="small" x="1208" y="352">the waste flow.</text>
+
+  <path class="line" d="M320 300 C355 300, 370 290, 405 290"/>
+  <path class="line" d="M675 290 C710 290, 725 290, 760 290"/>
+  <path class="line" d="M1090 290 C1125 290, 1145 298, 1180 298"/>
+
+  <rect class="card" x="90" y="505" width="285" height="175"/>
+  <text class="label" x="120" y="545">Pilot Locations</text>
+  <text class="small" x="120" y="582">Fort DeRussy</text>
+  <text class="small" x="120" y="607">Kuhio Beach</text>
+  <text class="small" x="120" y="632">Queen's Beach</text>
+  <text class="small" x="120" y="657">Sans Souci / Kaimana</text>
+
+  <rect class="card" x="405" y="505" width="285" height="175"/>
+  <text class="label" x="435" y="545">Maintenance</text>
+  <text class="small" x="435" y="582">Weekly inspections</text>
+  <text class="small" x="435" y="607">Broken gear removed</text>
+  <text class="small" x="435" y="632">QR condition reporting</text>
+  <text class="small" x="435" y="657">Partner check-ins</text>
+
+  <rect class="card" x="720" y="505" width="285" height="175"/>
+  <text class="label" x="750" y="545">Partners</text>
+  <text class="small" x="750" y="582">Nonprofit operator</text>
+  <text class="small" x="750" y="607">Hotel or local adoption</text>
+  <text class="small" x="750" y="632">Donation drives</text>
+  <text class="small" x="750" y="657">No city staff burden</text>
+
+  <rect class="card" x="1035" y="505" width="285" height="175"/>
+  <text class="label" x="1065" y="545">90-Day Gate</text>
+  <text class="small" x="1065" y="582">Use and turnover</text>
+  <text class="small" x="1065" y="607">Loss and damage</text>
+  <text class="small" x="1065" y="632">Feedback and complaints</text>
+  <text class="small" x="1065" y="657">Expand, modify, or stop</text>
+
+  <path class="line" d="M925 390 C835 455, 300 450, 232 505"/>
+  <path class="line" d="M925 390 C820 460, 605 450, 548 505"/>
+  <path class="line" d="M925 390 C890 450, 865 462, 862 505"/>
+  <path class="line" d="M925 390 C1040 455, 1140 455, 1178 505"/>
+
+  <rect class="gold" x="70" y="755" width="1260" height="78"/>
+  <text class="label" x="95" y="788">Guardrails</text>
+  <text class="small" x="230" y="788">No rentals. No lessons. No enforcement. No political claims. No agency endorsement unless written.</text>
+  <text class="small" x="230" y="815">Keep it removable, measurable, noncommercial, and easy to stop if it creates friction.</text>
+</svg>
