@@ -23,6 +23,8 @@ The site should:
 - Inform visitors about the proposal.
 - Invite honest feedback.
 - Invite supporters to sign or support the 90-day pilot once a real form link exists.
+- Show at least one realistic visual mockup so people can picture the station in real life.
+- Treat community and volunteer coordination as part of the opportunity, not an afterthought.
 - Help nonprofit, hotel, city, state, and community reviewers understand the idea quickly.
 - Avoid making the project look like a power grab, commercial workaround, enforcement campaign, or political attack.
 
@@ -87,9 +89,11 @@ Files:
 - `index.html`: public site content.
 - `styles.css`: visual design.
 - `config.js`: support-form URL configuration.
+- `assets/sharing-station-mockup.png`: AI-generated real-life style station mockup.
 - `assets/pilot-visual-overview.png`: main diagram image.
 - `assets/pilot-visual-overview.svg`: editable/source diagram.
 - `.replit`: Replit static site config.
+- `COMMUNITY_OUTREACH_ROADMAP.md`: supporter/community growth plan.
 
 Current support CTA:
 
@@ -183,5 +187,6 @@ Before handing off:
 - Is this for trusted feedback, public outreach, agency review, or supporter collection?
 - Should the page ask people to sign, review, introduce, donate gear, or volunteer?
 - Are we allowed to publish this revision publicly?
+- Is Discord needed now, or only after people ask how to help?
 - Is the current language too official, not official enough, or exactly right?
 - Could this wording trigger avoidable political, jurisdictional, or commercial-activity friction?

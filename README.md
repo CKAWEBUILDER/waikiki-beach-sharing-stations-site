@@ -8,6 +8,7 @@ Before any Codex, Claude Code, Replit, or design-agent session, read:
 
 1. `MEMORY.md`
 2. `PROGRESS.md`
+3. `COMMUNITY_OUTREACH_ROADMAP.md` when working on support, signers, Discord, Facebook, volunteers, or nonprofit outreach.
 
 These files define the project vision, public/private boundary, agent roles, and handoff protocol.
 
