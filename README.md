@@ -2,6 +2,15 @@
 
 Static outreach website for the public-facing Waikiki Beach Sharing Stations proposal.
 
+## Agent Start
+
+Before any Codex, Claude Code, Replit, or design-agent session, read:
+
+1. `MEMORY.md`
+2. `PROGRESS.md`
+
+These files define the project vision, public/private boundary, agent roles, and handoff protocol.
+
 ## Local Preview
 
 ```bash
@@ -33,3 +42,8 @@ Do not publish supporter email addresses.
 
 This folder is Replit-ready as a static site. Import or upload only this `site/` folder, not the full private planning repo, because the full repo contains internal strategy notes.
 
+For the public site repo, import:
+
+https://github.com/CKAWEBUILDER/waikiki-beach-sharing-stations-site
+
+Do not import the private planning repo into Replit for public deployment.
